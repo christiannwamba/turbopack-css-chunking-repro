@@ -1,0 +1,12 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+allowBuilds:
+  sharp: set this to true or false
+
+onlyBuiltDependencies:
+  - sharp
+
+# Don't re-run `pnpm install` (and fail on ignored build scripts) before every script.
+verifyDepsBeforeRun: false

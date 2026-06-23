@@ -1,0 +1,13 @@
+{
+	# No HTTP->HTTPS redirect noise; we only use the HTTPS listener.
+	auto_https disable_redirects
+	admin off
+}
+
+# Browser <-> Caddy is HTTP/2 (TLS). Caddy <-> next start is HTTP/1.1, but the
+# client-observed protocol (what Resource Timing reports) is HTTP/2.
+localhost:8443 {
+	tls internal
+	encode gzip
+	reverse_proxy 127.0.0.1:3120
+}

@@ -1,0 +1,14 @@
+{
+  "name": "css-perf-lab",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "gen": "node scripts/gen-components.mjs",
+    "measure:pw": "node scripts/measure-playwright.mjs",
+    "measure:lh": "node scripts/measure-lighthouse.mjs"
+  },
+  "devDependencies": {
+    "lighthouse": "^12.2.1",
+    "playwright": "^1.48.0"
+  }
+}

@@ -1,0 +1,8 @@
+:global(.poc-header) {
+  color: #111;
+}
+.header {
+  font-weight: 700;
+  padding: 8px 14px;
+  border-bottom: 1px solid #111;
+}
